@@ -23,7 +23,7 @@ The library store is a python-based prorgam that helps the library owner to orga
 
 ## Technologies Used
 - **Python**: Used to build the program and implement its functions.
-- **JSON:**Used to store and load books and members" inormation
+- **JSON:** Used to store and load books and members" inormation
 
 
 ## How to Run
