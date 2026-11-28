@@ -27,6 +27,11 @@ The library store is a python-based prorgam that helps the library owner to orga
 
 
 ## How to Run
+### Option 1: run directly
+
+- ***Go into the repo releases and download the ".bat" file and then run it, no other files needed***
+
+### Option 2: run in IDE / terminal
 1. Make sure Python installed on your computer.
 ```bash
 winget install Python.Python.3.14
