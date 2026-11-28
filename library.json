@@ -1,0 +1,30 @@
+{
+    "books": [
+        {
+            "name": "A7a",
+            "author": "karas",
+            "year": 1920,
+            "availability": 5
+        },
+        {
+            "name": "zby",
+            "author": "tezy",
+            "year": 2001,
+            "availability": 25
+        }
+    ],
+    "members": [
+        {
+            "mname": "mina",
+            "age": 16,
+            "job": "sabac",
+            "broowed books": []
+        },
+        {
+            "mname": "yassa",
+            "age": 18,
+            "job": "fucking you",
+            "broowed books": []
+        }
+    ]
+}
